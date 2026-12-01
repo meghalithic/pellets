@@ -14,10 +14,11 @@ The program will open up the images one by one to set the scale and select parts
 The outputs are an annotated image appended with "_annotated" and a measurements.csv file.
 
 ## Experiment
-I have a series of images:
-- those with known measurements
-- those with varying number of pellets
-- those with varying degrees of sorting done
+I have a series of images (see [pellet_images.xlsx](https://github.com/meghalithic/pellets/blob/main/pellet_images.xlsx)):
+- those with known measurements (Camp Verde 12) (see [pellet_measurements.xlsx](https://github.com/meghalithic/pellets/blob/main/pellet_measurements.xlsx))
+- those with varying number of pellets (Tucson Mountains 1B)
+- those with varying degrees of sorting done (Tinajas Altas 12A, Tinajas Altas 3A)
+- those with varying amount of debris (Tinajas Altas 2B, Tinajas Altas 3A, Twin Peaks 2)
 
 The purpose of these mini experiments is to see how well the CV performs at identifying and measuring individual pellets.
 
