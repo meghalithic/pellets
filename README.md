@@ -22,12 +22,17 @@ I have a series of images:
 The purpose of these mini experiments is to see how well the CV performs at identifying and measuring individual pellets.
 
 ## How to run it
-`cd ~/to/folder
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-python measure_pellets.py ./photos/
-deactivate`
+`cd ~/to/folder`
+
+`python3 -m venv venv`
+
+`source venv/bin/activate`
+
+`pip install -r requirements.txt`
+
+`python measure_pellets.py ./photos/`
+
+`deactivate`
 
 to use later:
 `source venv/bin/activate`
